@@ -1,5 +1,5 @@
 name = "nisf"
-main = "worker.js"
+main = "nisf-worker.js"
 compatibility_date = "2026-01-01"
 
 [[durable_objects.bindings]]
